@@ -1,0 +1,47 @@
+{
+ "repo": "42000-australia-apis-for-agents-by-agentpopulation",
+ "title": "Australia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 42982,
+ "unique_urls": 42982,
+ "services": 332,
+ "formats": {
+  "json": 34652,
+  "xml": 2996,
+  "csv": 4936,
+  "geojson": 398
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 20331,
+  "Government & Open Data": 16877,
+  "Environment": 2179,
+  "Statistics & Economy": 1295,
+  "Hydrology & Oceans": 915,
+  "Transport & Mobility": 453,
+  "Maritime": 373,
+  "Energy": 161,
+  "Hazards": 151,
+  "Weather & Climate": 77,
+  "Science": 71,
+  "Finance": 51,
+  "Health": 48
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `AU` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Australia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 42982
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
